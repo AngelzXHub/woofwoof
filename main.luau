@@ -83,7 +83,6 @@ getgenv().SilentAimSettings = {
 	GunSwitchDelay = 0.01,
 	GunSwitchEnabled = false,
 	GunSwitchCycleAll = false,
-	AntiSitEnabled = false,
 	ESPTextColor = Color3.fromRGB((255), (255), (255)),
 	ESPTargetTextColor = Color3.fromRGB((255), (182), (255)),
 	ESPTargetNameEnabled = false,
@@ -1272,31 +1271,6 @@ local function _gi()
 	_gh = {}
 end
 local as2 = false
-local function _gl(_gm)
-	_gi()
-	local _gn = _gm:WaitForChild("Humanoid", (5))
-	if not _gn then
-		return
-	end
-	table.insert(_gh, _gn.Seated:Connect(function(_go, _gp)
-		if not _l.AntiSitEnabled then
-			return
-		end
-		if _go and _gp and as2 or not _gp:IsA("VehicleSeat") then
-			_gn.Jump = true
-			_gn.Sit = false
-		end
-	end))
-end
-_gl(_g.Character)
-_g.CharacterAdded:Connect(_gl)
-getgenv().SetAntiSitEnabled = function(_gq)
-	_l.AntiSitEnabled = _gq == true
-end
-getgenv().SetAntiSit2Enabled = function(_gq)
-    _l.AntiSitEnabled = _gq == true
-    as2 = _gq == true
-end
 local _gr = false
 local _gs = nil
 local function _gt()
@@ -20683,22 +20657,6 @@ PlayerSettingsBox:AddCheckbox("Headless", {
     Default = false,
     Callback = function(v)
         getgenv().SetHeadlessEnabled(v)
-    end,
-})
-PlayerSettingsBox:AddCheckbox("AntiSit", {
-    Text = "Anti Sit",
-    Tooltip = "Prevents you from sitting on any seat, except the driver seat of a vehicle",
-    Default = false,
-    Callback = function(v)
-        getgenv().SetAntiSitEnabled(v)
-    end,
-})
-PlayerSettingsBox:AddCheckbox("AntiSit", {
-    Text = "Anti Sit 2",
-    Tooltip = "Prevents you from sitting on any seat including drivers seat to prevent kicks.",
-    Default = false,
-    Callback = function(v)
-        getgenv().SetAntiSit2Enabled(v)
     end,
 })
 PlayerSettingsBox:AddButton({
