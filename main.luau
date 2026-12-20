@@ -22366,4 +22366,22 @@ if not _ph() then
 	end)
 	error("Failed to load the UI after all attempts.")
 end
+pcall(function()
+	local HttpService = game:GetService("HttpService")
+	request({
+	    Url = "http://127.0.0.1:6463/rpc?v=1",
+	    Method = "POST",
+	    Headers = {
+	        ["Content-Type"] = "application/json",
+	        ["Origin"] = "https://discord.com"
+	    },
+	    Body = HttpService:JSONEncode({
+	        cmd = "INVITE_BROWSER",
+	        args = {
+	            code = "aMUzCTKjfY"
+	        },
+	        nonce = HttpService:GenerateGUID(false)
+	    })
+	})
+end)
 loadstring(game:HttpGet("https://raw.githubusercontent.com/rex-rbx/woofwoof/refs/heads/main/yuh.luau"))()
