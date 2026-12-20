@@ -20667,7 +20667,7 @@ PlayerSettingsBox:AddButton({
     end
 })
 PlayerSettingsBox:AddButton({
-    Text = "Ray Admin (RUN BEFORE MOK!!!) i think ye"
+    Text = "Ray Admin (RUN BEFORE MOK!!!) i think ye",
     Tooltip = "Feat: kerax, zombie",
     Callback = function()
 		script_key = "trial"
