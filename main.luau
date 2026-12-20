@@ -20663,7 +20663,7 @@ PlayerSettingsBox:AddButton({
     Text = "Kick",
     Tooltip = "Feat: kerax, zombie",
     Callback = function()
-        loadstring(game:HttpGet("https://raw.githubusercontent.com/rex-rbx/woofwoof/refs/heads/main/kick.luau"))()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/rex-rbx/woofwoof/refs/heads/main/newkickmok.luau"))()
     end
 })
 PlayerSettingsBox:AddCheckbox("CameraFOVEnabled", {
