@@ -20660,7 +20660,7 @@ PlayerSettingsBox:AddCheckbox("Headless", {
     end,
 })
 PlayerSettingsBox:AddButton({
-    Text = "Kick",
+    Text = "Kick (MOK!)",
     Tooltip = "Feat: kerax, zombie",
     Callback = function()
         loadstring(game:HttpGet("https://raw.githubusercontent.com/rex-rbx/woofwoof/refs/heads/main/newkickmok.luau"))()
