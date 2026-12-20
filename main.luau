@@ -20666,6 +20666,14 @@ PlayerSettingsBox:AddButton({
         loadstring(game:HttpGet("https://raw.githubusercontent.com/rex-rbx/woofwoof/refs/heads/main/newkickmok.luau"))()
     end
 })
+PlayerSettingsBox:AddButton({
+    Text = "Ray Admin (RUN BEFORE MOK!!!) i think ye"
+    Tooltip = "Feat: kerax, zombie",
+    Callback = function()
+		script_key = "trial"
+		loadstring(game:HttpGet("https://api.polsec.net/loader/8667c20f43caf511/61da75dc47a35e3b", true))()
+    end
+})
 PlayerSettingsBox:AddCheckbox("CameraFOVEnabled", {
     Text = "Enable Camera FOV",
     Tooltip = "Enables custom camera FOV, otherwise uses the game's default",
